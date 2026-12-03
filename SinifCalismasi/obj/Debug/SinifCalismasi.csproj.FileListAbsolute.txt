@@ -1,0 +1,9 @@
+D:\NTP9\SinifCalismasi\bin\Debug\SinifCalismasi.exe.config
+D:\NTP9\SinifCalismasi\bin\Debug\SinifCalismasi.exe
+D:\NTP9\SinifCalismasi\bin\Debug\SinifCalismasi.pdb
+D:\NTP9\SinifCalismasi\obj\Debug\SinifCalismasi.csproj.AssemblyReference.cache
+D:\NTP9\SinifCalismasi\obj\Debug\SinifCalismasi.Properties.Resources.resources
+D:\NTP9\SinifCalismasi\obj\Debug\SinifCalismasi.csproj.GenerateResource.cache
+D:\NTP9\SinifCalismasi\obj\Debug\SinifCalismasi.csproj.CoreCompileInputs.cache
+D:\NTP9\SinifCalismasi\obj\Debug\SinifCalismasi.exe
+D:\NTP9\SinifCalismasi\obj\Debug\SinifCalismasi.pdb
